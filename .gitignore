@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+
+# Virtual Environment
+venv/
+.venv
+env/
+.env
+
+# Logs
+app.log
+*.log
+
+# Vim
+*.swp
+*.swo
+*~
